@@ -1,0 +1,22 @@
+{
+  "id": "domus-core",
+  "store": "domus",
+  "slug": "core",
+  "title": "Core — Cojín Ortopédico de Descompresión",
+  "sourceUrl": "https://domus-es.com/core-cojin-ortopedico-de-descompresion/",
+  "desktopImage": "backups/domus/core/core-fullpage-desktop.webp",
+  "mobileImage": "backups/domus/core/core-fullpage-mobile.webp",
+  "archiveUrl": "backups/domus/core/index.html",
+  "counts": {
+    "galeria": 8,
+    "seccion": 10,
+    "desplegable": 1,
+    "resena": 10,
+    "general": 2
+  },
+  "imagesSaved": 31,
+  "imagesFailed": 0,
+  "origKB": 3752.9,
+  "optKB": 2445.3,
+  "savedPct": 34.8
+}

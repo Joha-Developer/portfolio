@@ -1,0 +1,22 @@
+{
+  "id": "kalenza-medicrest",
+  "store": "kalenza",
+  "slug": "medicrest",
+  "title": "MedicRest — Massageador Shiatsu Termoterapêutico",
+  "sourceUrl": "https://kalenza-pt.com/medicrest-massageador-shiatsu-termoterapeutico/",
+  "desktopImage": "backups/kalenza/medicrest/medicrest-fullpage-desktop.webp",
+  "mobileImage": "backups/kalenza/medicrest/medicrest-fullpage-mobile.webp",
+  "archiveUrl": "backups/kalenza/medicrest/index.html",
+  "counts": {
+    "galeria": 5,
+    "seccion": 12,
+    "desplegable": 2,
+    "resena": 9,
+    "general": 2
+  },
+  "imagesSaved": 30,
+  "imagesFailed": 0,
+  "origKB": 1769.3,
+  "optKB": 1500.8,
+  "savedPct": 15.2
+}

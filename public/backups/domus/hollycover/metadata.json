@@ -1,0 +1,22 @@
+{
+  "id": "domus-hollycover",
+  "store": "domus",
+  "slug": "hollycover",
+  "title": "HollyCover — Fundas Navideñas para Silla",
+  "sourceUrl": "https://domus-es.com/hollycover-fundas-navidenas-para-silla/",
+  "desktopImage": "backups/domus/hollycover/hollycover-fullpage-desktop.webp",
+  "mobileImage": "backups/domus/hollycover/hollycover-fullpage-mobile.jpg",
+  "archiveUrl": "backups/domus/hollycover/index.html",
+  "counts": {
+    "galeria": 5,
+    "seccion": 18,
+    "desplegable": 0,
+    "resena": 9,
+    "general": 2
+  },
+  "imagesSaved": 34,
+  "imagesFailed": 0,
+  "origKB": 3366.5,
+  "optKB": 2852.7,
+  "savedPct": 15.3
+}

@@ -1,0 +1,16 @@
+node_modules/
+dist/
+.npm-cache/
+
+# Internal orchestration notes
+HANDOFF_CODEX.md
+HANDOFF_CODEX_V2.md
+
+# Keep only the 4 featured product backups in git (~16.5 MB).
+# The other 26 backups stay safely stored locally on disk.
+public/backups/domus/*
+!public/backups/domus/hollycover/
+!public/backups/domus/core/
+public/backups/kalenza/*
+!public/backups/kalenza/medicrest/
+!public/backups/kalenza/bikeaura/

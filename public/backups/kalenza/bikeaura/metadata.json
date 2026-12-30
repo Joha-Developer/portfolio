@@ -1,0 +1,22 @@
+{
+  "id": "kalenza-bikeaura",
+  "store": "kalenza",
+  "slug": "bikeaura",
+  "title": "BikeAura — Luz de Posição 6 em 1",
+  "sourceUrl": "https://kalenza-pt.com/bikeaura-luz-de-posicao-6-em-1-para-bicicletas/",
+  "desktopImage": "backups/kalenza/bikeaura/bikeaura-fullpage-desktop.webp",
+  "mobileImage": "backups/kalenza/bikeaura/bikeaura-fullpage-mobile.webp",
+  "archiveUrl": "backups/kalenza/bikeaura/index.html",
+  "counts": {
+    "galeria": 9,
+    "seccion": 13,
+    "desplegable": 2,
+    "resena": 8,
+    "general": 2
+  },
+  "imagesSaved": 34,
+  "imagesFailed": 0,
+  "origKB": 3578.6,
+  "optKB": 2887.2,
+  "savedPct": 19.3
+}
